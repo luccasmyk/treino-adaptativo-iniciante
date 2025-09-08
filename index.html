@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Plano de Treino - Personal Trainer Manus</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>💪 Meu Plano de Treino</h1>
+            <p>Personal Trainer Manus - Treino de Adaptação e Condicionamento</p>
+        </div>
+    </header>
+
+    <nav class="workout-nav">
+        <div class="container">
+            <button class="nav-btn active" onclick="showWorkout('treino1')">Treino 1</button>
+            <button class="nav-btn" onclick="showWorkout('treino2')">Treino 2</button>
+            <button class="nav-btn" onclick="showWorkout('treino3')">Treino 3</button>
+            <button class="nav-btn" onclick="showWorkout('cardio')">Cardio</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Treino 1 -->
+        <section id="treino1" class="workout-section active">
+            <div class="workout-header">
+                <h2>🏋️‍♂️ Treino 1 - Full Body</h2>
+                <div class="workout-info">
+                    <span class="duration">⏱️ 30-40 min</span>
+                    <span class="equipment">🏋️ Halteres + Mini Bands</span>
+                </div>
+            </div>
+
+            <div class="exercise-grid">
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h3>1. Agachamento Goblet</h3>
+                        <span class="sets-reps">3 x 10-12</span>
+                    </div>
+                    <div class="exercise-content">
+                        <p><strong>Músculos:</strong> Pernas, Glúteos, Core</p>
+                        <p><strong>Execução:</strong> Segure um halter na vertical contra o peito. Mantenha as costas retas e agache como se fosse sentar em uma cadeira. Desça até onde se sentir confortável sem curvar a lombar.</p>
+                        <div class="video-container">
+                            <a href="https://www.youtube.com/watch?v=MeIiIdhvXT4" target="_blank" class="video-link">
+                                📹 Ver Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h3>2. Remada Curvada com Halteres</h3>
+                        <span class="sets-reps">3 x 10-12</span>
+                    </div>
+                    <div class="exercise-content">
+                        <p><strong>Músculos:</strong> Costas, Bíceps</p>
+                        <p><strong>Execução:</strong> Incline o tronco para a frente com as costas retas. Puxe os halteres em direção à sua barriga, contraindo os músculos das costas.</p>
+                        <div class="video-container">
+                            <a href="https://www.youtube.com/watch?v=roCP6wCXPqo" target="_blank" class="video-link">
+                                📹 Ver Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h3>3. Supino Chão com Halteres</h3>
+                        <span class="sets-reps">3 x 10-12</span>
+                    </div>
+                    <div class="exercise-content">
+                        <p><strong>Músculos:</strong> Peito, Ombros, Tríceps</p>
+                        <p><strong>Execução:</strong> Deite-se no chão com os joelhos dobrados. Empurre os halteres para cima até estender os cotovelos, depois desça de forma controlada.</p>
+                        <div class="video-container">
+                            <a href="https://www.youtube.com/watch?v=VmB1G1K7v94" target="_blank" class="video-link">
+                                📹 Ver Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h3>4. Elevação Pélvica com Mini Band</h3>
+                        <span class="sets-reps">3 x 15-20</span>
+                    </div>
+                    <div class="exercise-content">
+                        <p><strong>Músculos:</strong> Glúteos, Posteriores</p>
+                        <p><strong>Execução:</strong> Deite-se, coloque a mini band um pouco acima dos joelhos. Mantenha os pés no chão e eleve o quadril, fazendo força para abrir os joelhos contra o elástico.</p>
+                        <div class="video-container">
+                            <a href="https://www.youtube.com/watch?v=aTAW8zkz9Nc" target="_blank" class="video-link">
+                                📹 Ver Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h3>5. Desenvolvimento de Ombros Sentado</h3>
+                        <span class="sets-reps">3 x 10-12</span>
+                    </div>
+                    <div class="exercise-content">
+                        <p><strong>Músculos:</strong> Ombros, Tríceps</p>
+                        <p><strong>Execução:</strong> Sentado em uma cadeira ou no chão, eleve os halteres acima da cabeça até estender os cotovelos.</p>
+                        <div class="video-container">
+                            <a href="https://www.youtube.com/watch?v=qEwKCR5JCog" target="_blank" class="video-link">
+                                📹 Ver Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h3>6. Prancha Abdominal</h3>
+                        <span class="sets-reps">3 x 30-45s</span>
+                    </div>
+                    <div class="exercise-content">
+                        <p><strong>Músculos:</strong> Core (Abdômen)</p>
+                        <p><strong>Execução:</strong> Mantenha o corpo reto como uma prancha, apoiado nos antebraços e pontas dos pés. Contraia bem o abdômen para não forçar a lombar.</p>
+                        <div class="video-container">
+                            <a href="https://www.youtube.com/watch?v=ASdvN_XEl_c" target="_blank" class="video-link">
+                                📹 Ver Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rest-info">
+                <p><strong>⏰ Descanso:</strong> 45 a 60 segundos entre cada série</p>
+            </div>
+        </section>
+
+        <!-- Treino 2 -->
+        <section id="treino2" class="workout-section">
+            <div class="workout-header">
+                <h2>🏋️‍♂️ Treino 2 - Full Body (Alternativo)</h2>
+                <div class="workout-info">
+                    <span class="duration">⏱️ 30-40 min</span>
+                    <span class="equipment">🏋️ Halteres + Mini Bands</span>
+                </div>
+            </div>
+
+            <div class="exercise-grid">
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h3>1. Agachamento Sumô com Halter</h3>
+                        <span class="sets-reps">3 x 10-12</span>
+                    </div>
+                    <div class="exercise-content">
+                        <p><strong>Músculos:</strong> Pernas (ênfase em adutores), Glúteos, Core</p>
+                        <p><strong>Execução:</strong> Pés mais afastados que a largura dos ombros, pontas dos pés levemente para fora. Segure um halter com as duas mãos à frente do corpo. Agache mantendo as costas retas.</p>
+                        <div class="video-container">
+                            <a href="https://www.youtube.com/watch?v=u_TTcv8FvOk" target="_blank" class="video-link">
+                                📹 Ver Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h3>2. Remada Unilateral com Halter (Serrote)</h3>
+                        <span class="sets-reps">3 x 10-12 (cada lado)</span>
+                    </div>
+                    <div class="exercise-content">
+                        <p><strong>Músculos:</strong> Costas, Bíceps</p>
+                        <p><strong>Execução:</strong> Apoie uma mão e um joelho em um banco ou superfície elevada. Mantenha as costas retas e puxe o halter em direção ao quadril, contraindo a escápula.</p>
+                        <div class="video-container">
+                            <a href="https://www.youtube.com/watch?v=EUisRaNkCd4" target="_blank" class="video-link">
+                                📹 Ver Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h3>3. Flexão de Braço</h3>
+                        <span class="sets-reps">3 x 8-12</span>
+                    </div>
+                    <div class="exercise-content">
+                        <p><strong>Músculos:</strong> Peito, Ombros, Tríceps</p>
+                        <p><strong>Execução:</strong> Mãos um pouco mais afastadas que a largura dos ombros. Desça o peito em direção ao chão e empurre para cima. Se for difícil, apoie os joelhos no chão.</p>
+                        <div class="video-container">
+                            <a href="https://www.youtube.com/watch?v=GOj4TMPVuZg" target="_blank" class="video-link">
+                                📹 Ver Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h3>4. Elevação Lateral com Halteres</h3>
+                        <span class="sets-reps">3 x 12-15</span>
+                    </div>
+                    <div class="exercise-content">
+                        <p><strong>Músculos:</strong> Ombros (lateral)</p>
+                        <p><strong>Execução:</strong> Em pé, com halteres nas mãos e braços estendidos ao lado do corpo. Eleve os braços lateralmente até a altura dos ombros, mantendo uma leve flexão nos cotovelos.</p>
+                        <div class="video-container">
+                            <a href="https://www.youtube.com/watch?v=jannLx4RxKo" target="_blank" class="video-link">
+                                📹 Ver Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h3>5. Rosca Direta com Halteres</h3>
+                        <span class="sets-reps">3 x 10-12</span>
+                    </div>
+                    <div class="exercise-content">
+                        <p><strong>Músculos:</strong> Bíceps</p>
+                        <p><strong>Execução:</strong> Em pé, com halteres nas mãos e palmas para frente. Flexione os cotovelos, levando os halteres em direção aos ombros, contraindo o bíceps.</p>
+                        <div class="video-container">
+                            <a href="https://www.youtube.com/watch?v=c__3LAiXYOk" target="_blank" class="video-link">
+                                📹 Ver Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h3>6. Abdominal Remador</h3>
+                        <span class="sets-reps">3 x 15-20</span>
+                    </div>
+                    <div class="exercise-content">
+                        <p><strong>Músculos:</strong> Abdômen</p>
+                        <p><strong>Execução:</strong> Deite-se de costas, pernas estendidas e braços acima da cabeça. Simultaneamente, levante o tronco e as pernas, abraçando os joelhos.</p>
+                        <div class="video-container">
+                            <a href="https://www.youtube.com/watch?v=Ss5h69C_GFM" target="_blank" class="video-link">
+                                📹 Ver Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rest-info">
+                <p><strong>⏰ Descanso:</strong> 45 a 60 segundos entre cada série</p>
+            </div>
+        </section>
+
+        <!-- Treino 3 -->
+        <section id="treino3" class="workout-section">
+            <div class="workout-header">
+                <h2>🏋️‍♂️ Treino 3 - Full Body (Alternativo)</h2>
+                <div class="workout-info">
+                    <span class="duration">⏱️ 30-40 min</span>
+                    <span class="equipment">🏋️ Halteres + Mini Bands</span>
+                </div>
+            </div>
+
+            <div class="exercise-grid">
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h3>1. Afundo com Halteres</h3>
+                        <span class="sets-reps">3 x 10-12 (cada perna)</span>
+                    </div>
+                    <div class="exercise-content">
+                        <p><strong>Músculos:</strong> Pernas, Glúteos</p>
+                        <p><strong>Execução:</strong> Em pé, segurando um halter em cada mão. Dê um passo à frente com uma perna e abaixe o corpo até que ambos os joelhos formem um ângulo de 90 graus. Mantenha o tronco reto.</p>
+                        <div class="video-container">
+                            <a href="https://www.youtube.com/watch?v=6Zz_RG0EHFE" target="_blank" class="video-link">
+                                📹 Ver Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h3>2. Puxada Alta com Mini Band</h3>
+                        <span class="sets-reps">3 x 12-15</span>
+                    </div>
+                    <div class="exercise-content">
+                        <p><strong>Músculos:</strong> Costas (grande dorsal)</p>
+                        <p><strong>Execução:</strong> Prenda a mini band em um ponto alto (porta, batente) ou segure-a com as mãos acima da cabeça. Puxe a mini band para baixo, contraindo as costas.</p>
+                        <div class="video-container">
+                            <a href="https://www.youtube.com/watch?v=tY7sk8ZH6_g" target="_blank" class="video-link">
+                                📹 Ver Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h3>3. Crucifixo Inverso com Halteres</h3>
+                        <span class="sets-reps">3 x 12-15</span>
+                    </div>
+                    <div class="exercise-content">
+                        <p><strong>Músculos:</strong> Ombros (posterior), Costas</p>
+                        <p><strong>Execução:</strong> Incline o tronco para a frente, com os halteres nas mãos e braços levemente flexionados. Eleve os halteres lateralmente, apertando as escápulas.</p>
+                        <div class="video-container">
+                            <a href="https://www.youtube.com/watch?v=7QxlkUq_f6Q" target="_blank" class="video-link">
+                                📹 Ver Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h3>4. Tríceps Testa com Halteres</h3>
+                        <span class="sets-reps">3 x 10-12</span>
+                    </div>
+                    <div class="exercise-content">
+                        <p><strong>Músculos:</strong> Tríceps</p>
+                        <p><strong>Execução:</strong> Deite-se de costas, segurando um halter com as duas mãos acima da cabeça. Flexione os cotovelos, levando o halter em direção à testa, e estenda novamente.</p>
+                        <div class="video-container">
+                            <a href="https://www.youtube.com/watch?v=GwZzKiEmbcU" target="_blank" class="video-link">
+                                📹 Ver Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h3>5. Panturrilha em Pé com Halteres</h3>
+                        <span class="sets-reps">3 x 15-20</span>
+                    </div>
+                    <div class="exercise-content">
+                        <p><strong>Músculos:</strong> Panturrilha</p>
+                        <p><strong>Execução:</strong> Em pé, segurando halteres ao lado do corpo. Eleve-se na ponta dos pés, contraindo a panturrilha, e desça lentamente.</p>
+                        <div class="video-container">
+                            <a href="https://www.youtube.com/watch?v=taJ1LKIwwKI" target="_blank" class="video-link">
+                                📹 Ver Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-header">
+                        <h3>6. Elevação de Pernas (Deitado)</h3>
+                        <span class="sets-reps">3 x 15-20</span>
+                    </div>
+                    <div class="exercise-content">
+                        <p><strong>Músculos:</strong> Abdômen (inferior)</p>
+                        <p><strong>Execução:</strong> Deite-se de costas, mãos sob o quadril (opcional). Mantenha as pernas estendidas e eleve-as até formar um ângulo de 90 graus com o tronco, e desça lentamente sem tocar o chão.</p>
+                        <div class="video-container">
+                            <a href="https://www.youtube.com/watch?v=SGrcg8mmza0" target="_blank" class="video-link">
+                                📹 Ver Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rest-info">
+                <p><strong>⏰ Descanso:</strong> 45 a 60 segundos entre cada série</p>
+            </div>
+        </section>
+
+        <!-- Cardio -->
+        <section id="cardio" class="workout-section">
+            <div class="workout-header">
+                <h2>🏃‍♂️ Plano de Cardio (Caminhada/Corrida)</h2>
+                <div class="workout-info">
+                    <span class="duration">⏱️ 20-30 min</span>
+                    <span class="frequency">📅 3-5x por semana</span>
+                </div>
+            </div>
+
+            <div class="cardio-content">
+                <div class="cardio-section">
+                    <h3>🎯 Objetivo</h3>
+                    <p>Melhorar o condicionamento cardiovascular e auxiliar na redução da gordura abdominal através de progressão gradual.</p>
+                </div>
+
+                <div class="cardio-section">
+                    <h3>📋 Programa de Adaptação (Método "Caminha-Corre")</h3>
+                    
+                    <div class="week-plan">
+                        <h4>Semana 1-2:</h4>
+                        <ul>
+                            <li>🚶‍♂️ Aqueça com 5 minutos de caminhada leve</li>
+                            <li>🔄 Alterne: <strong>1 minuto de corrida leve</strong> com <strong>4 minutos de caminhada</strong></li>
+                            <li>🔁 Repita este ciclo 4-5 vezes</li>
+                            <li>🚶‍♂️ Finalize com 5 minutos de caminhada para desaquecer</li>
+                        </ul>
+                    </div>
+
+                    <div class="week-plan">
+                        <h4>Semana 3-4:</h4>
+                        <ul>
+                            <li>🚶‍♂️ Aqueça com 5 minutos de caminhada leve</li>
+                            <li>🔄 Alterne: <strong>2 minutos de corrida leve</strong> com <strong>3 minutos de caminhada</strong></li>
+                            <li>🔁 Repita o ciclo 5 vezes</li>
+                            <li>🚶‍♂️ Finalize com 5 minutos de caminhada</li>
+                        </ul>
+                    </div>
+
+                    <div class="progression-tip">
+                        <h4>📈 Como Progredir:</h4>
+                        <p>A cada duas semanas, aumente o tempo de corrida e diminua o de caminhada (ex: 3 min de corrida / 2 min de caminhada). Faça isso de forma gradual até conseguir correr por 20-30 minutos contínuos. <strong>Ouça seu corpo</strong>; se sentir dor, volte para a caminhada.</p>
+                    </div>
+                </div>
+
+                <div class="cardio-section">
+                    <h3>🎥 Aquecimento Recomendado</h3>
+                    <div class="video-container">
+                        <a href="https://www.youtube.com/watch?v=8lAIMH7vLQE" target="_blank" class="video-link">
+                            📹 Aquecimento Dinâmico (5 min)
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>💡 <strong>Dica:</strong> Mantenha a consistência! É melhor treinar regularmente com menos intensidade do que fazer um treino muito pesado e precisar parar por vários dias.</p>
+            <p>🏆 Personal Trainer Manus - Seu parceiro na jornada fitness</p>
+        </div>
+    </footer>
+
+    <script>
+        function showWorkout(workoutId) {
+            // Remove active class from all sections and buttons
+            document.querySelectorAll('.workout-section').forEach(section => {
+                section.classList.remove('active');
+            });
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+
+            // Add active class to selected section and button
+            document.getElementById(workoutId).classList.add('active');
+            event.target.classList.add('active');
+
+            // Scroll to top of the page
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
+
